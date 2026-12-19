@@ -1,4 +1,17 @@
-# GreysESOReshadePreset
+# GreysESOReshadePreset (Fork — ReShade 6.x Ready)
+Fork of [IamGreyWolf/GreysESOReshadePreset](https://github.com/IamGreyWolf/GreysESOReshadePreset) maintained for **ReShade 6.x** compatibility (including Linux / Steam / Proton via [kawlyn/ESO-Linux-Reshade](https://github.com/kawlyn/ESO-Linux-Reshade)).
+
+All original preset design and credit belong to **IamGreyWolf**.
+
+## What Changed in This Fork
+- Added `ReshadeVersion6.x/` (leaving `ReshadeVersion5.9.2/` and `ReshadeVersion4_OLD/` untouched).
+- Updated `ReShade.fxh` and `ReShadeUI.fxh` from upstream `crosire/reshade-shaders` (`slim` branch).
+- Updated `AmbientLight.fx` (`PS_AL_DetectLow`) to use `tex2Dlod` inside the loop after `discard` for strict ReShade 6.x / `d3dcompiler_47` compatibility.
+- Omitted bundled `dxgi.dll` from `ReshadeVersion6.x/` (install the latest official ReShade DLL from [reshade.me](https://reshade.me) or via `setup_eso_reshade.fish`).
+
+---
+
+# Original README
 I worked on a light-weight, high performant yet beautiful ESO reshade preset.
 
 ## How to install (if you don't have Reshade)
