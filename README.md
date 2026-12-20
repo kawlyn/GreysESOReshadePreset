@@ -8,7 +8,7 @@ All original preset design and credit belong to **IamGreyWolf**.
 - Updated `ReShade.fxh` and `ReShadeUI.fxh` from upstream `crosire/reshade-shaders` (`slim` branch).
 - Updated `AmbientLight.fx` (`PS_AL_DetectLow`) to use `tex2Dlod` inside the loop after `discard` for strict ReShade 6.x / `d3dcompiler_47` compatibility.
 - Added upstream `CAS.fx` (AMD Contrast Adaptive Sharpening, from `CeeJayDK/SweetFX`) and `qUINT_bloom.fx` (from `martymcmodding/qUINT`).
-- Added an optional modernized preset **`kawlyn.ini`** alongside the untouched **`Grey.ini`** — swaps `LumaSharpen.fx` → `CAS.fx` and `AmbientLight.fx` → `qUINT_bloom.fx` while keeping Grey's color grading (`PD80_02_Bonus_LUT_pack`, `MartysMods_LOCALLAPLACIAN`, `qUINT_lightroom`, `Vibrance`, `EyeAdaption`).
+- Added **`kawlyn.ini`** as the default preset (`PresetPath=.\kawlyn.ini`) alongside the untouched **`Grey.ini`** — swaps `LumaSharpen.fx` → `CAS.fx` and `AmbientLight.fx` → `qUINT_bloom.fx` while keeping Grey's color grading (`PD80_02_Bonus_LUT_pack`, `MartysMods_LOCALLAPLACIAN`, `qUINT_lightroom`, `Vibrance`, `EyeAdaption`).
 - Enabled `PerformanceMode=1` and bound the overlay hotkey to **`F10`** (`KeyOverlay=121,0,0,0` — avoids clashing with ESO's `Home` key) in `ReshadeVersion6.x/ReShade.ini`.
 - Omitted bundled `dxgi.dll` from `ReshadeVersion6.x/` (install the latest official ReShade DLL from [reshade.me](https://reshade.me) or via `setup_eso_reshade.fish`).
 
