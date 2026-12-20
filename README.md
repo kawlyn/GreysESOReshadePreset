@@ -1,5 +1,5 @@
 # GreysESOReshadePreset (Fork — ReShade 6.x Ready)
-Fork of [IamGreyWolf/GreysESOReshadePreset](https://github.com/IamGreyWolf/GreysESOReshadePreset) maintained for **ReShade 6.x** compatibility (including Linux / Steam / Proton via [kawlyn/ESO-Linux-Reshade](https://github.com/kawlyn/ESO-Linux-Reshade)).
+Fork of [IamGreyWolf/GreysESOReshadePreset](https://github.com/IamGreyWolf/GreysESOReshadePreset) maintained for **ReShade 6.x** compatibility (including Linux / Steam / Proton via [kawlyn/ESO-Linux-Graphics-Tweaks](https://github.com/kawlyn/ESO-Linux-Graphics-Tweaks)).
 
 All original preset design and credit belong to **IamGreyWolf**.
 
